@@ -2,8 +2,7 @@ cask "flickpill" do
   version "0.9.2"
   sha256 "4f55b2055ec07f0d62d3e57eea61c183078a99e9457f81b4d7fe742de257de51"
 
-  url "https://github.com/yeelone/FlickPill/releases/download/#{version}/FlickPill-#{version}.dmg",
-      verified: "github.com/yeelone/FlickPill/"
+  url "https://github.com/yeelone/FlickPill/releases/download/#{version}/FlickPill-#{version}.dmg"
   name "FlickPill"
   desc "Floating window switcher with window wall, shortcuts, and clipboard history"
   homepage "https://flickpill.infyniclick.com/"
