@@ -1,6 +1,6 @@
 cask "flickpill" do
-  version "0.9.5"
-  sha256 "9592fff3a58a18a76f34c32081787cd0fdaee70b47b70c1e1bed9771cb4036a9"
+  version "0.9.6"
+  sha256 "7cd389e4bcde9ce56db838b1d2ca6a0bc6002728d35dbf6d5a49d904a83d1ec8"
 
   url "https://github.com/yeelone/FlickPill/releases/download/#{version}/FlickPill-#{version}.dmg"
   name "FlickPill"
